@@ -1,3 +1,3 @@
-# LMS Backend Wiki Sidebar
+Sidebar
 
 
