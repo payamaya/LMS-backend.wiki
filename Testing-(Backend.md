@@ -5,4 +5,11 @@
 - **Moq**: For mocking dependencies in unit tests.
 
 ## Sample Tests
-``Will have later``
+- Test user authentication logic.
+- Test course creation and assignment submission APIs.
+
+## Integration Testing
+- Test end-to-end API calls using a testing framework such as Postman or Swagger UI.
+
+## Running Tests
+- Use `dotnet test` to run unit tests.
