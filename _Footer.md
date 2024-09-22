@@ -13,7 +13,6 @@
 - [Testing](testing.md)
 - [Future Improvements](future-improvements.md)
 - [Student Features](student-features.md)
-- [Sidebar](Sidebar.md)
 
 ### Contact Information
 For questions or feedback, please reach out to the project maintainers:
