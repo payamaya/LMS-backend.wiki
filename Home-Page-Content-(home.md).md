@@ -27,9 +27,8 @@ If you're looking to contribute to the LMS backend, please check the following:
 - Reporting issues or feature requests
 
 ## Contact
-For any questions or issues, please reach out to the project maintainers via [email@example.com](mailto:email@example.com).
+For any questions or issues, please reach out to the project maintainers via (mailto:paulyashou81@gmail.com).
 
 ---
 
 Thank you for visiting the LMS backend wiki! We hope you find the information helpful.
-
