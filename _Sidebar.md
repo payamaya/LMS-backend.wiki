@@ -14,4 +14,3 @@
 
 ## Contribution
 - [Contribution Guidelines](home.md#contribution-guidelines)
-For easy navigation, refer to the [LMS Backend Wiki Sidebar](Sidebar.md).
