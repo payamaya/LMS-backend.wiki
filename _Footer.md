@@ -4,7 +4,7 @@
 
 ### Useful Links
 - [Home](home.md)
-- [Project Overview](project-overview.md)
+- [Project Overview](Project Overview)
 - [Backend Overview](backend-overview.md)
 - [Database Design](database-design.md)
 - [Authentication & Authorization](authentication.md)
