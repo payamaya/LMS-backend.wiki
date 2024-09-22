@@ -27,7 +27,7 @@ If you're interested in contributing to the LMS backend, please follow these gui
 - Report any issues or feature requests.
 
 ## Contact
-For any questions, issues, or feedback, please reach out to the project maintainers via [email@example.com](mailto:paulyashou81@gmail.com).
+For any questions, issues, or feedback, please reach out to the project maintainers via [paulyashou81@gmail.com](mailto:paulyashou81@gmail.com).
 
 ---
 
